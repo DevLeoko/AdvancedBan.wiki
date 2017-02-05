@@ -1,4 +1,4 @@
 * [[Getting Started|Home]]
   * [[Features]]
   * [[Installation]]
-  * [[Permissions]]
+  * [[Commands & Permissions]]
