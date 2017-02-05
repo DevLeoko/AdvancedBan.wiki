@@ -1,3 +1,5 @@
+![Commands & permissions](https://proxy.spigotmc.org/ec52dd40e97a988e267085eff228b203fcb7f403?url=http%3A%2F%2Fi.imgur.com%2FGSJ1YJQ.png)
+
 [NEEDED]  
 {OPTIONAL}  
 | = or  
