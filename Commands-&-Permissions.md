@@ -110,6 +110,8 @@ Displays some System-Information which are useful for the configuration
 To use the command  
 _- **ab.systemprefs**_  
 
+***
+
 The next list are the same permissions as above (in the same order) for easy copy paste.
 
 ab.kick.use  
