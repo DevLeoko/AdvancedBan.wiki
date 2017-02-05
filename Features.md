@@ -1,4 +1,4 @@
-## Features
+[https://proxy.spigotmc.org/1d267a73a6592f214803876687a50634b61302ad?url=http%3A%2F%2Fi.imgur.com%2Fz6UKDj7.png](Features)
 
 * Ban-, Kick-, Mute- and Warn-System
 * BungeeCord & Bukkit/Spigot-Plugin in one
