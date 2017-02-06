@@ -2,3 +2,4 @@
   * [[Features]]
   * [[Installation]]
   * [[Commands & Permissions]]
+  * [[Tutorial video's]]
