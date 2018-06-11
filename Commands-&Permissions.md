@@ -1,3 +1,4 @@
+![Commands & permissions](https://proxy.spigotmc.org/ec52dd40e97a988e267085eff228b203fcb7f403?url=http%3A%2F%2Fi.imgur.com%2FGSJ1YJQ.png)
 Most of the permission nodes follow a simple layout:
 `ab.PUNISHMENT.ACCESS`
 So, for example, the `/ban` command has the permission node `ab.ban.perma` and the `/tempwarn` command has `ab.warn.temp` being `ban` and `warn` the punishments and `temp` and `perma` the access level.
